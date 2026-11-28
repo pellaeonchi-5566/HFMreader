@@ -1,3 +1,44 @@
+# HFMreader Lite V2 — Experimental Public Test
+
+2026-11-29 · Pellaeon Chi · Package 2.0.0-lite.public.1 · Tag lite-v2-public.1
+
+This is **Lite V2**, the second public Lite edition. It is not the separate full HFMreader V2 development project.
+
+## Changed: fresh session for every fault operation
+
+After identification, a human pause could leave the ECU session unusable before the first fault-memory request. Earlier attempts failed even after about 1.4–1.7 seconds, so a two-second idle threshold was insufficient.
+
+Before every F3 read, and after the user confirms an F4 clear, Lite now closes the identification session, reconnects and compares the complete ECU identity. It then starts the fault scan immediately. An identity change cancels the operation before fault reading/clearing. The pre-clear scan, existing erase sequence and post-clear scan remain together. A failed erase command is never automatically replayed.
+
+This is an intentional operation-start reconnect, not an automatic retry of a failed control command. Existing numeric fault mappings, independent description catalog, confirmation dialog, raw logging and keyboard controls are retained.
+
+## What the latest vehicle log supports
+
+The owner's 2026-11-29 retest identified BOSCH **0135451332 / 41/00** three times and completed two 32-byte fault-memory scans across fresh sessions without communication errors. Both banks were empty. The clear path therefore recorded **attempted=false and sent no erase command**; an empty-memory result must not be reported as successful erasure.
+
+Those operation handoffs occurred after about 4.21 and 2.80 seconds. This supports successful owner-ECU reading across fresh sessions, but does not isolate the improvement in the earlier 1.4–1.7 second failure window. It does not establish compatibility with other ECUs. The separately rebuilt public EXE has offline package acceptance, not a new physical vehicle test.
+
+## Validation and publication
+
+- 14 Lite regression tests and 9 runtime tests passed.
+- 44,064 single-bit mapping comparisons and 7,424 HHT numerical comparisons passed.
+- Clean-ZIP frozen GUI, spawned simulation transport, read, language switch, export and disconnect are checked before publication.
+- Clean public package: no original Hfm.dat, readable HFMreader Python sources, private logs or HHT binaries. Source remains privately retained.
+- Unknown definitions, including the original 31 entries and Lite codes 121/122, remain explicitly unverified.
+- No new live-data dashboard, adaptation reset, actuator testing or coding functionality.
+
+Download **HFMreader_Lite_V2_public.1_WIN64.zip**, verify SHA256SUMS.txt and extract to a new writable folder. Keep the EXE and _internal together. Run CHECK_PC.cmd, optionally SIMULATE.cmd, then Start_Lite.cmd. Keep older logs.
+
+Use F7 to export reviewed HFMreader_V2_*.zip files under logs/lite. This inherited archive name is shared by Lite V1 and Lite V2: report the exact software edition. Successful, partial and failed tests are all welcome; no clear experiment is required. No automatic uploads.
+
+## 繁體中文
+
+Lite V2 每次讀碼、或確認清碼後，都先重建連線並核對完整 ECU 身分，避免辨識後的操作等待讓通訊失效。主人 ECU 已有最新辨識與讀碼成功紀錄；該次記憶體為空，未送清碼命令，不能宣稱該次完成清除。仍未證實跨車相容，也不是完整 HFMreader V2。
+
+---
+
+## Previous releases
+
 # HFMreader Lite V1 — Experimental Public Test 1
 
 2026-11-13 · Pellaeon Chi · Package 1.0.0-lite.public.1

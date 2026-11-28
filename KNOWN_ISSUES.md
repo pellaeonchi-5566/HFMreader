@@ -1,4 +1,6 @@
-# Lite known issues and research limits
+# Lite V2 known issues and research limits
+
+The latest owner-ECU retest completed two empty scans after fresh connections; no erase was attempted. The 1.4–1.7 second failure window was not separately retested. The new public EXE was tested offline, not on a vehicle.
 
 - Physical cross-ECU initialization, timing and clear qualification remain open. Offline equivalence and simulation do not prove vehicle compatibility.
 - Prior full builds produced wrong/unverified Bosch 45/00 values; VDO 42/00 initialization was unresolved. Lite narrows the task and collects evidence; it is not a proven fix for either problem.

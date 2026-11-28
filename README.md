@@ -1,8 +1,14 @@
-# HFMreader Lite — Experimental Public Test 1
+# HFMreader Lite V2 — Experimental Public Test
 
 **繁體中文：請先閱讀 [Lite 中文操作卡](LITE_START_ZH_TW.md)。這次改用較簡單的 ECU 辨識與故障碼工具，邀請車友協助蒐集成功或失敗的紀錄；尚未證實全面跨車相容。**
 
 Free Windows software by **Pellaeon Chi** for voluntary Mercedes-Benz HFM compatibility research. Lite focuses on **ECU identification, fault-memory reading and local logs**. It also retains an explicitly confirmed experimental fault-clear operation. It is not a read-only tool and is not a replacement for a qualified diagnostic system.
+
+## 2026-11-29: Lite V2
+
+Every fault read or confirmed clear starts a fresh connection and rechecks the complete ECU identity before proceeding. This addresses the identification-to-fault-operation handoff; failed control commands are not automatically replayed. The latest owner-ECU retest completed two full empty fault scans, but sent no erase command. Cross-ECU compatibility remains unproven. See [release notes](RELEASE_NOTES.md).
+
+**Lite V2 is the second Lite edition, not the separate full HFMreader V2 project.** [Previous Lite V1](https://github.com/pellaeonchi-5566/HFMreader/releases/tag/lite-v1-public.1) remains available.
 
 ## Why a simpler tool?
 
@@ -12,7 +18,7 @@ The earlier full V1 releases and V2 development work have not established broad 
 
 ## Download one complete Windows ZIP
 
-**[Download HFMreader Lite V1 Public Test 1](https://github.com/pellaeonchi-5566/HFMreader/releases/download/lite-v1-public.1/HFMreader_Lite_V1_public.1_WIN64.zip)** · [Release and SHA-256](https://github.com/pellaeonchi-5566/HFMreader/releases/tag/lite-v1-public.1)
+**[Download HFMreader Lite V2 Public Test](https://github.com/pellaeonchi-5566/HFMreader/releases/download/lite-v2-public.1/HFMreader_Lite_V2_public.1_WIN64.zip)** · [Release and SHA-256](https://github.com/pellaeonchi-5566/HFMreader/releases/tag/lite-v2-public.1)
 
 Extract everything to a writable local folder. Keep **HFMreader_Lite.exe and `_internal` together**. No Python installation is required. Do not use GitHub's automatically generated Source code ZIP as the application.
 
