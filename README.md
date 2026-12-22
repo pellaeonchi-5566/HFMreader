@@ -4,6 +4,14 @@
 
 Free Windows software by **Pellaeon Chi** for voluntary Mercedes-Benz HFM compatibility research. Lite focuses on **ECU identification, fault-memory reading and local logs**. It also retains an explicitly confirmed experimental fault-clear operation. It is not a read-only tool and is not a replacement for a qualified diagnostic system.
 
+## Development update · Bosch 41/00 and 45/00
+
+We are testing a separate Windows build for Bosch **0135451332 (41/00)** and **0165455532 (45/00)**. It checks the ECU identity before collecting fault memory and live data. The new build has passed offline tests with simulated communication. We still need vehicle tests to verify the connection and compare the readings against independent measurements. The purpose of the 45/00 F9 sequence is still under review.
+
+**Lite V2 remains the public download.** The 41/45 candidate is not in the Lite ZIP. If you own either ECU, please [open an issue](https://github.com/pellaeonchi-5566/HFMreader/issues/new/choose) with your model, year, engine, ECU part number and adapter. A text report is enough. Please omit your VIN and adapter serial number.
+
+**繁體中文**　41/00 與 45/00 的即時讀值候選版已通過離線測試，仍待實車核對。現有 Lite V2 下載包不含此功能。歡迎有這兩款 ECU 的車友透過 Issues 留下車型、年份、引擎、ECU 料號及轉接器型號，請略去車身號碼與轉接器序號。
+
 ## 2026-11-29: Lite V2
 
 Every fault read or confirmed clear starts a fresh connection and rechecks the complete ECU identity before proceeding. This addresses the identification-to-fault-operation handoff; failed control commands are not automatically replayed. The latest owner-ECU retest completed two full empty fault scans, but sent no erase command. Cross-ECU compatibility remains unproven. See [release notes](RELEASE_NOTES.md).
