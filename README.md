@@ -12,6 +12,16 @@ We are testing a separate Windows build for Bosch **0135451332 (41/00)** and **0
 
 **繁體中文**　41/00 與 45/00 的即時讀值候選版已通過離線測試，仍待實車核對。現有 Lite V2 下載包不含此功能。歡迎有這兩款 ECU 的車友透過 Issues 留下車型、年份、引擎、ECU 料號及轉接器型號，請略去車身號碼與轉接器序號。
 
+## Need help getting started?
+
+Extract the **entire ZIP** first. In Claude Code or Codex, open the extracted folder containing the EXE as your workspace. Keep all subfolders together. You can paste this request in your own language:
+
+> Read the included instructions for this exact HFMreader edition. Explain the controls in my language, check which files and drivers I need, and help me run only the documented offline checks. Explain any errors. Do not open a COM port, start a vehicle session, confirm any prompt, remove a lock or upload logs. Stop and ask me if anything is unclear.
+
+Use a fresh copy without personal logs. You do not need to post the folder online. AI assistance depends on your setup and cannot verify physical wiring or authorize a vehicle test. Keep connection decisions and confirmations in your own hands.
+
+**繁體中文**　完整解壓後，用 Claude Code 或 Codex 開啟含 EXE 的整個資料夾，貼上上方提示即可請 AI 用中文說明按鍵、檢查檔案及協助離線測試。請用尚未產生私人 LOG 的乾淨副本，實車接線及確認由本人負責。
+
 ## 2026-11-29: Lite V2
 
 Every fault read or confirmed clear starts a fresh connection and rechecks the complete ECU identity before proceeding. This addresses the identification-to-fault-operation handoff; failed control commands are not automatically replayed. The latest owner-ECU retest completed two full empty fault scans, but sent no erase command. Cross-ECU compatibility remains unproven. See [release notes](RELEASE_NOTES.md).
