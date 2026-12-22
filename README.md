@@ -8,9 +8,11 @@ Free Windows software by **Pellaeon Chi** for voluntary Mercedes-Benz HFM compat
 
 We are testing a separate Windows build for Bosch **0135451332 (41/00)** and **0165455532 (45/00)**. It checks the ECU identity before collecting fault memory and live data. The new build has passed offline tests with simulated communication. We still need vehicle tests to verify the connection and compare the readings against independent measurements. The purpose of the 45/00 F9 sequence is still under review.
 
-**Lite V2 remains the public download.** The 41/45 candidate is not in the Lite ZIP. If you own either ECU, please [open an issue](https://github.com/pellaeonchi-5566/HFMreader/issues/new/choose) with your model, year, engine, ECU part number and adapter. A text report is enough. Please omit your VIN and adapter serial number.
+**[Download the 41/45 Extended_d RC1 research preview](https://github.com/pellaeonchi-5566/HFMreader/releases/tag/hfmr-41-45-extended-d-rc1)** · Windows x64, FTDI KKL, Traditional Chinese UI with an English guide. This build has not been tested on a vehicle. Read the F9 and fresh-connection limitations before testing. We welcome reviewed logs from successful, partial and failed attempts. See the release for reporting instructions.
 
-**繁體中文**　41/00 與 45/00 的即時讀值候選版已通過離線測試，仍待實車核對。現有 Lite V2 下載包不含此功能。歡迎有這兩款 ECU 的車友透過 Issues 留下車型、年份、引擎、ECU 料號及轉接器型號，請略去車身號碼與轉接器序號。
+**Lite V2 remains available separately.** The 41/45 candidate is not in the Lite ZIP. If you own either ECU, please [open an issue](https://github.com/pellaeonchi-5566/HFMreader/issues/new/choose) with your model, year, engine, ECU part number and adapter. A text report is enough. Please omit your VIN and adapter serial number.
+
+**繁體中文**　[41/00 與 45/00 的即時讀值候選版](https://github.com/pellaeonchi-5566/HFMreader/releases/tag/hfmr-41-45-extended-d-rc1)已通過離線測試，仍待實車核對。現有 Lite V2 下載包不含此功能。歡迎有這兩款 ECU 的車友透過 Issues 留下車型、年份、引擎、ECU 料號及轉接器型號，請略去車身號碼與轉接器序號。成功或失敗都歡迎附上檢查過的 LOG，公開附件任何人都能下載。
 
 ## Need help getting started?
 
