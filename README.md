@@ -1,46 +1,41 @@
-# HFMR V2.0.2 — Experimental Public Pre-release
+# HFMR V2.1.0 — Experimental Public Pre-release
 
-**[Download for Windows x64 · 下載完整 ZIP](https://github.com/pellaeonchi-5566/HFMreader/releases/download/v2.0.2-public.1/HFMR_V2.0.2_public_WIN64.zip)** · [SHA-256](https://github.com/pellaeonchi-5566/HFMreader/releases/download/v2.0.2-public.1/SHA256SUMS.txt) · [Release notes · 發行說明](https://github.com/pellaeonchi-5566/HFMreader/releases/tag/v2.0.2-public.1)
+**[Download Windows x64 · 下載完整 ZIP](https://github.com/pellaeonchi-5566/HFMreader/releases/download/v2.1.0-public.1/HFMR_V2.1.0_public_WIN64.zip)** · [SHA-256](https://github.com/pellaeonchi-5566/HFMreader/releases/download/v2.1.0-public.1/SHA256SUMS.txt) · [Release notes · 發行說明](https://github.com/pellaeonchi-5566/HFMreader/releases/tag/v2.1.0-public.1) · [繁體中文](#繁體中文)
 
-Build 13 · Free Mercedes-Benz HFM diagnostic research tool by **Pellaeon Chi** · [繁體中文](#繁體中文)
+**Build 18 · Windows x64 · English / 繁體中文 · Pellaeon Chi**
 
-**This build is awaiting vehicle testing.** It includes 12 experimental Bosch and VDO ECU profiles. A listed profile does not guarantee that your car will connect or that every reading is accurate.
+## Record the signals you care about
 
-## What's new
+Select a tile before connecting or during a session. Click it or use Tab and Space. A red dot marks a pinned signal. Switch pages and the selected signals keep recording. Press **K** to mark an event, then choose **View records** to compare trends in a local HTML chart, Excel workbook or CSV. Export also works during recording.
 
-- HFMR now limits how much leftover data it handles during wake-up and checks where each exchange begins and ends.
-- For the known Bosch 41/00 profile, interrupted reads can recover only after the ECU returns the same complete identity. Recovery attempts are limited. An uncertain fault-clear command is never repeated automatically.
-- The English fault reference includes 128 definitions with limited applicability. Unverified definitions stay marked as unknown. Fault numbers and raw bits are preserved.
+- **F1** switches languages. Ctrl+D toggles day/night mode. F12 toggles full screen. The header and larger tiles make ECU names and values easier to read.
+- On first use of a profile (except the known Bosch 41/00 identity), HFMR attempts an initial survey including identification, equipment, fault memory and a data round. Bosch 45/00 uses whole groups. Pin all requests all 18 groups. More groups can slow updates. Rereading faults pauses live polling.
+- **This build has passed offline tests only.** The 12 experimental Bosch and VDO profiles do not guarantee compatibility. Earlier vehicle results do not validate this build. Samples are taken at different times. Gaps and unknown fault definitions are intentional. Fault reference text is in English where available.
 
-## First run
+## Start here
 
-Verify the ZIP checksum, extract everything to a new folder and run `CHECK.cmd`. Wait for **CHECK PASS**. This checks the software offline. Run `START.cmd` and press **F7** for simulated practice without a car or cable.
+1. Verify SHA-256, extract the entire ZIP to a new writable folder and run CHECK.cmd. Wait for CHECK PASS. This is an offline check. Run START.cmd, press F1 for English if needed, then F7 for synthetic practice. Confirm simulation mode before pressing F2.
+2. For a vehicle session, park safely, confirm wiring and power, install the matching CH340/CH341 or FTDI driver and close other diagnostic tools. F5 refreshes ports. Select COM with Tab and press F2. F3 shows live data, PgUp/PgDn changes pages, F4 reads faults and F6 shows raw details. Stop on an unknown ECU or communication failure.
+3. No fault clearing is needed for research. Clear only with owner consent, ignition on, engine stopped and stable power. Save the initial codes, follow F8, F9 and F11 once, then verify both banks with F4. Never repeat an uncertain clear.
 
-For a vehicle test, install the appropriate CH340/CH341 or FTDI driver, verify wiring and power, and close other diagnostic tools. Use F5 to refresh ports, Tab to select COM and F2 to connect. F3 shows live data, F4 fault codes and F6 raw values. Stop if the ECU is unknown or communication fails. See `操作卡.txt` in the ZIP.
+## Successful and failed sessions both help
 
-## Please share your test logs, even when everything works
+Press Esc, wait for recording to stop and exit with F10. Keep the original logs folder. Review a copy of the relevant JSONL files for identifiers, labels and paths, redact personal details and ZIP the reviewed copy. Keep simulated sessions separate. Nothing uploads automatically. Public attachments are visible to everyone.
 
-We have access to only a few cars. Successful logs help us compare ECU and adapter combinations. Partial reads and failed connections show us where communication stops. **You do not need to clear faults to help.**
-
-1. Press Esc to stop and F10 to exit. Keep the original `logs` folder. In V2.0.2, F7 selects simulation. Keep practice sessions separate from vehicle results.
-2. Review a copy of the relevant session, remove personal details and ZIP the reviewed files. Nothing uploads automatically. Public attachments are visible to everyone.
-3. [Submit vehicle results and logs](https://github.com/pellaeonchi-5566/HFMreader/issues/new?template=vehicle-test.yml). Include V2.0.2 build 13, model, year, engine, ECU part number, adapter, Windows version and outcome. Attach the ZIP if comfortable. If no log was created, tell us the last step and any error message.
+[Submit test results and logs](https://github.com/pellaeonchi-5566/HFMreader/issues/new?template=vehicle-test.yml) with version, model/year, engine, ECU, adapter, Windows version, selected signals and outcome. A successful trace helps compare sampling across vehicles. Partial reads and failed connections show where communication stopped. If no log exists, describe the last step and error. Sharing is voluntary.
 
 ## 繁體中文
 
-**[下載 HFMR V2.0.2 完整 ZIP](https://github.com/pellaeonchi-5566/HFMreader/releases/download/v2.0.2-public.1/HFMR_V2.0.2_public_WIN64.zip) · 本版仍待實車驗證。** 內含 12 組 Bosch、VDO 實驗性 ECU 設定，列入設定仍不代表一定能連線或每項讀值都正確。
+**V2.1.0 build 18 目前只完成離線測試，尚待實車驗證。** 內含 12 組 Bosch 與 VDO 實驗設定，實際相容性及讀值仍待核對。故障碼採適用範圍有限的英文參考定義，未確認者保留未知標示。
 
-這次加強喚醒時的殘留資料處理，並檢查每筆通訊的起點與結尾。已知 Bosch 41/00 讀取中斷時，可有限次重新連線，完整 ECU 身分必須一致才能繼續。清碼結果不明時，程式不會自動重送。另提供 128 筆有適用範圍限制的英文故障定義，未確認的項目保留未知標示、編號及原始位元。
+1. 核對 SHA-256，完整解壓到新的可寫入資料夾，執行 CHECK.cmd，確認 CHECK PASS。開啟 START.cmd，F1 切換中英文，Ctrl+D 切換日夜，F12 全螢幕。按 F7 確認為模擬模式後，F2 可離線練習。
+2. 連線前或讀取中，點選數值格或用 Tab、空白鍵加入持續記錄。紅點表示換頁後仍會取樣。K 加入標記，「看紀錄」可在記錄中或停止後匯出 HTML 曲線、Excel 和 CSV。新版放大數字並簡化頁首與 ECU 名稱。
+3. 接車前停妥，核對供電及接線，安裝 CH340／CH341 或 FTDI 驅動，關閉其他診斷工具。F5 更新，Tab 選 COM，F2 連線。首次使用該 ECU 設定時（已知 Bosch 41/00 身分除外），會嘗試讀取身分、配備、故障碼和一輪資料。F3 即時值，PgUp／PgDn 翻頁，F4 重讀故障碼時暫停即時取樣，F6 看原始值。45 全車全選會讀 18 組，更新可能變慢。各欄取樣時間不同，空白不代表零。
+4. 未知 ECU 或通訊失敗請停止。回報不需清碼。若確需清碼，須車主同意、引擎停止、點火 ON、供電穩定。先保存故障碼，依畫面 F8、F9、F11 確認一次，F4 核對兩區。結果不明勿重送。
+5. Esc 停止並等待結束，F10 關閉。保留 logs 原件，將實車與模擬分開，檢查本次 JSONL 副本的識別資訊、標籤與路徑，移除個資後再壓成 ZIP。程式不自動上傳，公開附件人人可見。
+6. **成功、部分成功、失敗或連不上都歡迎[自願回報結果與 LOG](https://github.com/pellaeonchi-5566/HFMreader/issues/new?template=vehicle-test.yml)**。請附版本、車型年份、引擎、ECU、轉接器、Windows 版本、勾選項目及結果。若未產生日誌，提供最後步驟與錯誤訊息也有幫助。
 
-核對 SHA-256 後完整解壓到新資料夾，執行 `CHECK.cmd`，確認 **CHECK PASS**。這只代表離線檢查通過。開啟 `START.cmd` 後按 **F7**，沒有車和線也能練習。接車前請閱讀包內的 `操作卡.txt`，安裝對應的 CH340/CH341 或 FTDI 驅動，確認接線、供電及 COM，並關閉其他診斷工具。遇到未知 ECU 或通訊失敗請停止。
-
-### 成功、部分成功、讀取失敗或完全連不上，都歡迎回傳 LOG
-
-我們能接觸的實車有限。成功紀錄能協助比對不同 ECU 和轉接器，失敗紀錄則能幫忙找出通訊中斷的位置。**不需要為了回報而清碼。**
-
-1. 按 Esc 停止、F10 離開，保留原始 `logs` 資料夾。請將模擬與實車紀錄分開。
-2. 複製這次測試的紀錄，檢查並移除個資後再壓成 ZIP。程式不會自動上傳，公開附件任何人都能下載。
-3. [填寫測試結果並自願附上 LOG](https://github.com/pellaeonchi-5566/HFMreader/issues/new?template=vehicle-test.yml)。請註明 V2.0.2 build 13、車型、年份、引擎、ECU 料號、轉接器、Windows 版本與結果。若沒有產生 LOG，留下最後操作步驟和錯誤訊息也很有幫助。
+[Previous release · V2.0.2 舊版](https://github.com/pellaeonchi-5566/HFMreader/releases/tag/v2.0.2-public.1)
 
 ## Need help getting started?
 
