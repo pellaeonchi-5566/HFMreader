@@ -132,7 +132,7 @@
       "id": "logs",
       "attributes": {
         "label": "Reviewed test ZIP (optional)",
-        "description": "Lite: use F7 and attach the reviewed HFMreader_V2_*.zip from logs/lite. Older full builds: HFMreader_RESULTS_*.zip. Attachments are optional and publicly accessible; omit private files."
+        "description": "HFMR V2.1.2: ZIP a reviewed copy of the relevant JSONL files from logs. Remove VIN, adapter IDs, personal labels and paths. Keep simulation separate. Lite: use F7 and attach the reviewed HFMreader_V2_*.zip from logs/lite. Older full builds: HFMreader_RESULTS_*.zip. Attachments are optional and publicly accessible; omit private files."
       },
       "validations": {
         "required": false,

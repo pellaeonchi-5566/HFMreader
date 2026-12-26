@@ -1,3 +1,7 @@
+> **HFMR V2.1.2** · [Current instructions, test limits and log submission · 最新操作、驗證範圍與 LOG 回報](releases/v2.1.2-public.1.md)
+>
+> Earlier versions only below. 以下適用於舊版。
+
 # Submit Vehicle Test Results & Logs
 
 Success is useful research evidence, not just failure. Select **Successful**, **Partially Successful**, **Failed**, or **Connection Failed**.

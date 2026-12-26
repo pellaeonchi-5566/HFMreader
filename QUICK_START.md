@@ -1,3 +1,7 @@
+> **HFMR V2.1.2** · [Current instructions, test limits and log submission · 最新操作、驗證範圍與 LOG 回報](releases/v2.1.2-public.1.md)
+>
+> Earlier versions only below. 以下適用於舊版。
+
 # Lite quick start
 
 1. Download the complete **HFMreader_Lite_V2_public.1_WIN64.zip** release asset and extract it to a writable local folder. Keep `_internal` beside the EXE. No Python installation is needed.

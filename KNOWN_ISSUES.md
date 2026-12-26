@@ -1,3 +1,7 @@
+> **HFMR V2.1.2** · [Current instructions, test limits and log submission · 最新操作、驗證範圍與 LOG 回報](releases/v2.1.2-public.1.md)
+>
+> Earlier versions only below. 以下適用於舊版。
+
 # Lite V2 known issues and research limits
 
 The latest owner-ECU retest completed two empty scans after fresh connections; no erase was attempted. The 1.4–1.7 second failure window was not separately retested. The new public EXE was tested offline, not on a vehicle.
