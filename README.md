@@ -10,6 +10,22 @@ Free Windows software for Mercedes-Benz HFM diagnostics and voluntary compatibil
 
 On 26 December 2026, **V2.1.0 build 18** recorded about 17 minutes on one **Bosch 41/00**. Live logging continued through engine start and warm-up. The connection dropped at shutdown and recovered in about four seconds. After an engine-off clear, both fault banks read empty. There was no simultaneous factory-tool comparison.
 
+### Real-world vehicle recording available for download
+
+We have made our approximately 17-minute real-world diagnostic recording publicly available for reference, research and comparison.
+
+- Vehicle: 1993 Mercedes-Benz W124 300E 2.8
+- Engine: M104
+- ECU: Bosch HFM 013 545 13 32 (41/00)
+- Interface: CH340 KKL
+- Software: HFMR V2.1.0 Build 18
+
+The package includes raw communication logs, interactive HTML charts, Excel and CSV exports.
+
+You can explore the recorded data without connecting to a vehicle.
+
+[Download vehicle recording (14.09 MB)](https://github.com/pellaeonchi-5566/HFMreader/releases/download/v2.1.2-public.1/HFMR_V2.1.0_Bosch_41-00_vehicle_log_20261226.zip) · [SHA-256](https://github.com/pellaeonchi-5566/HFMreader/releases/download/v2.1.2-public.1/SHA256SUMS_vehicle_log_20261226.txt)
+
 **V2.1.2 build 21 has only been tested offline.** We especially need reports from other 41/00 cars, 45/00, 43/44 and VDO owners. [Share a reviewed log or a short report](https://github.com/pellaeonchi-5566/HFMreader/issues/new?template=vehicle-test.yml) even if everything worked or you could not connect. Reading and logging are enough.
 
 ## Changes since V2.1.0
@@ -41,6 +57,22 @@ Press Esc, wait for recording to stop and exit with F10. Keep the original logs 
 ## 繁體中文
 
 **實車紀錄來自 V2.1.0 build 18。** 2026 年 12 月 26 日，一輛 Bosch 41/00 連續測試約 17 分鐘，連線發動到暖車持續記錄。熄火時斷線一次，約 4 秒後自動接回。引擎停止後清碼，兩區讀回皆空。當次未與原廠工具同步比對。
+
+### 實車診斷紀錄開放下載
+
+我們公開提供約 17 分鐘的完整實車診斷紀錄，歡迎下載參考、研究及交叉比對。
+
+- 測試車輛：1993 Mercedes-Benz W124 300E 2.8
+- 引擎：M104
+- ECU：Bosch HFM 013 545 13 32（41/00）
+- 診斷線材：CH340 KKL
+- 測試版本：HFMR V2.1.0 Build 18
+
+資料包包含原始通訊紀錄、互動式 HTML 曲線圖、Excel 及 CSV 匯出資料。
+
+即使手邊沒有車輛，也可以直接瀏覽實際的診斷數據與變化趨勢。
+
+[下載實車紀錄（14.09 MB）](https://github.com/pellaeonchi-5566/HFMreader/releases/download/v2.1.2-public.1/HFMR_V2.1.0_Bosch_41-00_vehicle_log_20261226.zip) · [SHA-256](https://github.com/pellaeonchi-5566/HFMreader/releases/download/v2.1.2-public.1/SHA256SUMS_vehicle_log_20261226.txt)
 
 **V2.1.2 build 21 已做離線測試，尚未接車。** 歡迎其他 41/00，以及 45/00、43／44 和 VDO 車主[分享測試紀錄](https://github.com/pellaeonchi-5566/HFMreader/issues/new?template=vehicle-test.yml)。成功、部分成功、失敗或連不上都很有幫助。只需讀取與記錄，不必清碼。
 
